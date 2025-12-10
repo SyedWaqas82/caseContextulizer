@@ -1,0 +1,23 @@
+### Get Welcome Message
+GET http://localhost:3000/
+
+###
+
+### Health Check
+GET http://localhost:3000/health
+
+###
+
+### Health Check
+GET http://localhost:3000/chat/test
+
+###
+
+
+###contextulized chat completion
+POST http://localhost:3000/chat/contextualize
+Content-Type: application/json
+
+{
+    "dealId": 83164
+}
